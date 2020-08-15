@@ -11,11 +11,13 @@
 * Ein Spieler soll seine offenen Spiele anzeigen können.
 * Ein Spieler soll seinen Namen nach einer Authentisierung über eine bekannte Federation Reservieren können.
 * Das Spiel soll Wettereinflüsse simulieren.
-* Das Spiel soll eine Rangliste der anzeigen können.
+* Das Spiel soll eine Rangliste der besten Spieler anzeigen können.
+* Das Spiel soll in mindestens 2 CH Landessprachen verfügbar sein.
 
 ## Nicht Funktional
 * Das Spiel soll mittels Touch wie auch mittels Maus bedient werden können.
 * Der Spieler soll seinen Namen frei wählen können.
 * Der Spieler soll mit besonderen Leistungen Vorteile erhalten (bessere Waffen) 
-* Der Spieler soll in Echtzeit über den gegnerichen Schlag unterrichtet werden.
+* Der Spieler soll in Echtzeit (<5s) über den gegnerichen Schlag unterrichtet werden.
 * Die Flugbahn soll visualisiert werden.
+* Das Spiel muss sich der Bildschirmgrösse anpassen.
