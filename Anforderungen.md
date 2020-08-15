@@ -17,3 +17,5 @@
 * Das Spiel soll mittels Touch wie auch mittels Maus bedient werden können.
 * Der Spieler soll seinen Namen frei wählen können.
 * Der Spieler soll mit besonderen Leistungen Vorteile erhalten (bessere Waffen) 
+* Der Spieler soll in Echtzeit über den gegnerichen Schlag unterrichtet werden.
+* Die Flugbahn soll visualisiert werden.
