@@ -10,7 +10,10 @@
 * Ein Spiel muss verlassen und zu einem späteren Zeitpunkt wieder aufgenommen werden können.
 * Ein Spieler soll seine offenen Spiele anzeigen können.
 * Ein Spieler soll seinen Namen nach einer Authentisierung über eine bekannte Federation Reservieren können.
+* Das Spiel soll Wettereinflüsse simulieren.
+* Das Spiel soll eine Rangliste der anzeigen können.
 
 ## Nicht Funktional
 * Das Spiel soll mittels Touch wie auch mittels Maus bedient werden können.
 * Der Spieler soll seinen Namen frei wählen können.
+* Der Spieler soll mit besonderen Leistungen Vorteile erhalten (bessere Waffen) 
