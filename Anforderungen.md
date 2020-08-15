@@ -7,7 +7,10 @@
 * Der Spieler muss ein neues eröffnen können.
 * Der Spieler muss einem Spiel beitreten können.
 * Der Spieler soll einen Partner aus dem Spiel heraus einladen können.
-
+* Ein Spiel muss verlassen und zu einem späteren Zeitpunkt wieder aufgenommen werden können.
+* Ein Spieler soll seine offenen Spiele anzeigen können.
+* Ein Spieler soll seinen Namen nach einer Authentisierung über eine bekannte Federation Reservieren können.
 
 ## Nicht Funktional
-* Das Spiel soll auf Mobile 
+* Das Spiel soll mittels Touch wie auch mittels Maus bedient werden können.
+* Der Spieler soll seinen Namen frei wählen können.
