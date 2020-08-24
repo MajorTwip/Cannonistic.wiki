@@ -1,7 +1,10 @@
 # Das Spiel
 
 ## Idee
+Das Spiel beginnt auf einem spiegelsymetrischen Gelände, auf dem zwei Spieler jeweils einen oder mehrere Türme haben. Diese Türme sind mit einem Geschütz, einer Kanone, bestückt.
 Es geht darum, mit Intuition und vielleicht auch Glück, die gegnerischen Kanonentürme zu vernichten.
+Herantasten wird aufgrund der sich ständig ändernden Wetterverhältnisse nicht so einfach sein.
+
 
 ## Spielregeln
 
